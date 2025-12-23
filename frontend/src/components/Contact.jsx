@@ -1,7 +1,7 @@
 import { MapPin, Phone, Mail, Clock, MessageCircle } from "lucide-react";
 
 export const Contact = () => {
-  const whatsappNumber = "5511999999999"; // Replace with actual number
+  const whatsappNumber = "5581985661087";
   const whatsappMessage = encodeURIComponent(
     "Olá! Gostaria de saber mais sobre os produtos da King & Queen."
   );
@@ -11,12 +11,12 @@ export const Contact = () => {
     {
       icon: MapPin,
       title: "Endereço",
-      content: "Av. Paulista, 1000 - São Paulo, SP",
+      content: "Rua Olavo Bilac, 66 - Garapu, Cabo de Santo Agostinho - PE",
     },
     {
       icon: Phone,
       title: "Telefone",
-      content: "(11) 99999-9999",
+      content: "(81) 98566-1087",
     },
     {
       icon: Mail,

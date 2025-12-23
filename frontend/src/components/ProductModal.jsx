@@ -23,7 +23,7 @@ export const ProductModal = ({ product, isOpen, onClose }) => {
     return names[category] || category;
   };
 
-  const whatsappNumber = "5511999999999";
+  const whatsappNumber = "5581985661087";
   const whatsappMessage = encodeURIComponent(
     `Olá! Tenho interesse no produto: ${product.name_pt} - ${formatPrice(product.price)}`
   );
