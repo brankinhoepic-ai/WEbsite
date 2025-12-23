@@ -1,5 +1,5 @@
 import { X, MessageCircle, ChevronRight } from "lucide-react";
-import { Dialog, DialogContent, DialogTitle } from "./ui/dialog";
+import { Dialog, DialogContent, DialogTitle, DialogDescription } from "./ui/dialog";
 
 export const ProductModal = ({ product, isOpen, onClose }) => {
   if (!product) return null;
@@ -36,6 +36,7 @@ export const ProductModal = ({ product, isOpen, onClose }) => {
         data-testid="product-modal"
       >
         <DialogTitle className="sr-only">{product.name_pt}</DialogTitle>
+        <DialogDescription className="sr-only">{product.description_pt}</DialogDescription>
         <div className="grid md:grid-cols-2">
           {/* Image */}
           <div className="relative aspect-square">

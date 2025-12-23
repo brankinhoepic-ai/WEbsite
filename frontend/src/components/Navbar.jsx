@@ -90,7 +90,7 @@ export const Navbar = () => {
       {/* Mobile Menu */}
       {isMobileMenuOpen && (
         <div
-          className="md:hidden absolute top-full left-0 right-0 bg-[#0A0A0A] border-t border-[#333333]"
+          className="md:hidden fixed top-16 left-0 right-0 bottom-0 bg-[#0A0A0A] border-t border-[#333333] z-50"
           data-testid="mobile-menu"
         >
           <div className="container-custom py-6 flex flex-col gap-4">
@@ -99,7 +99,7 @@ export const Navbar = () => {
                 key={link.name}
                 to={link.path}
                 onClick={() => handleNavClick(link.path)}
-                className={`text-base font-medium py-2 ${
+                className={`text-base font-medium py-3 block ${
                   location.pathname === link.path
                     ? "text-[#D4AF37]"
                     : "text-[#F5F5F5]"
